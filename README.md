@@ -1,0 +1,1 @@
+System is designed to automate opening your email so you can check for any new updates
